@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Exec(sed)",
+      "Exec(dropdb)",
+      "Exec(psql)",
+      "Exec(cd)",
+      "Exec(grep)",
+      "Exec(curl)",
+      "Exec(awk)"
+    ]
+  }
+}
