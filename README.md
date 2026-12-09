@@ -105,4 +105,4 @@ individual groups).
 
 ## Author
 
-TADMON-YAYA Franklin Lenny — 000642958# INFO-H417-Database-System-Architecture-2026-2027
+TADMON-YAYA Franklin Lenny — INFO-H417-Database-System-Architecture-2026-2027
